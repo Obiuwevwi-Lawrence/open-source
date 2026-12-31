@@ -1,0 +1,4 @@
+projectaria-tools
+numpy
+# Optional, for --transcribe:
+# faster-whisper

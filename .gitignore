@@ -1,0 +1,7 @@
+__pycache__/
+*.vrs
+*.wav
+*.csv
+*_csv/
+export_report.json
+transcripts/
