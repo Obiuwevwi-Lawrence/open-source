@@ -28,6 +28,14 @@ python export_aria_gen2_sensors.py /path/to/recording.vrs
 
 One CSV each for `eyegaze`, `ppg`, `imu_left`, `imu_right`, `temperature`, `baro0`, `mag0` and `als`, when present in the recording; an `audio/` folder; and `export_report.json`.
 
+## Plots
+
+Draw one PNG for each exported CSV:
+
+```bash
+python plot_aria_csv.py /path/to/recording_csv
+```
+
 ## Limitations
 
 - Video and camera streams stay in the VRS.

@@ -1,4 +1,6 @@
 projectaria-tools
 numpy
+pandas
+matplotlib
 # Optional, for --transcribe:
 # faster-whisper
